@@ -1,0 +1,59 @@
+*{
+    text-decoration: none;
+    list-style: none;
+}
+.promotion-card{
+    padding: 5px;
+    transition: all .4s ease;
+}
+.titre-promotion{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.titre-promotion a{
+    color: #1E40AF;
+    font-weight: 600;
+}
+.titre-promotion h3{
+    font-size: clamp(1.2rem,8vw,1.8rem);
+}
+.promo-box{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid rgba(0,0,0,0.1);
+    height: 7rem;
+    text-align: center;
+    padding: 10px;
+    border-radius: .4rem;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    transition: all .4s ease;
+}
+.texte-reduction{
+    transition: all .4s ease;
+    padding: 5px;
+    margin-top: 1.4rem;
+    margin-left: .5rem;
+}
+.texte-reduction p{
+    font-weight: 300;
+    font-size: .8rem;
+}
+.texte-reduction h4{
+    font-weight: 450;
+}
+.img-reduction img{
+    width: 8.2rem;
+    height: 5.6rem;
+    border-radius: .3rem;
+    transition: all .4s ease;
+}
+@media(max-width:768px){
+    .texte-reduction{
+        margin-top: .9rem;
+        margin-left: .1rem;
+    }
+    .texte-reduction h4{
+        font-size: 1rem;
+    }
+}

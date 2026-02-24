@@ -1,0 +1,55 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Inter',sans-serif;
+}
+.balance{
+    padding: 1rem;
+}
+.balance-card{
+    position: relative;
+    width: 90vw;
+    height: 10rem;
+    background: linear-gradient(90deg,#2755C6,#316BDD);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+   border-radius: .5rem;
+   transition: all .4s ease;
+}
+.total{
+    color: #D3DCF2;
+    font-weight: 500;
+    margin-left: 1rem;
+}
+.montant{
+    color: #fff;
+    font-size: clamp(1.2rem,8vw,1.8rem);
+    margin-left: 1rem;
+    font-weight: 680;
+}
+button{
+    width: 8rem;
+    height: 2.3rem;
+    border-radius: .4rem;
+    border: none;
+    background-color: #fff;
+    color: #2755C6;
+    font-weight: bolder;
+    font-size: .9rem;
+    margin-left:70%;
+}
+button:hover{
+    background-color: #2755C6;
+    color: #fff;
+    border: 1px solid white;
+    transition: all .4s ease-in;
+}
+
+@media(max-width:768px){
+    button{
+        margin-left:60%;
+    }
+}

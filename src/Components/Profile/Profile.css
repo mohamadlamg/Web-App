@@ -1,0 +1,46 @@
+.profile{
+    text-align: center;
+    padding-top: 20%;
+    transition: all .4s ease;
+}
+.block{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border: 1px solid rgba(0,0,0,0.1);
+    margin: 5px;
+    border-radius: .1rem;
+    transition: all .4s ease;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.02);
+    margin-top: 2rem;
+}
+.block p{
+    font-weight: 600;
+}
+.en-cours{
+    color: #e50000;
+    font-weight: 600;
+}
+.client-info{
+    margin-top: 1.5rem;
+}
+.img-profile img{
+    width: 8rem;
+    height: 8rem;
+    border-radius: 50% 50%;
+}
+.historic,.historic-dette{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border: 1px solid rgba(0,0,0,0.1);
+    height: 3rem;
+    margin: 1.5rem 1rem;
+    border-radius: .2rem;
+    transition: all .4s ease;
+    cursor: pointer;
+}
+.historic-dette{
+    background-color: #FEE2E2;
+    color: #991B1B;
+}

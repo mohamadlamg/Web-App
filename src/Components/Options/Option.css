@@ -1,0 +1,30 @@
+.option-card{
+    display: flex;
+    padding: 5px;
+}
+.option{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.icon-option{
+    background-color: #c4d5ee;
+    height: 2.9rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 2.9rem;
+    border-radius: 50% 50%;
+    font-size: 1.9rem;
+}
+.box p{
+    font-weight: 410;
+    margin-top: 2px;
+}

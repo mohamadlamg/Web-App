@@ -1,0 +1,45 @@
+.dettes-card{
+    display: flex;
+    padding: 4px;
+}
+.dettes{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 5px;
+    background-color: #FEE2E2;
+    border-radius: .4rem;
+    align-items: center;
+}
+.texte-dette{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.texte-dette h4{
+    color: #991B1B;
+}
+.texte-dette p{
+    font-size: 1rem;
+    margin-top: .4rem;
+    color: #7e2c2c;
+}
+.texte-dette p span{
+    font-weight: 600;
+}
+.montant-dette{
+    color: #EF4545;
+    font-weight: bold;
+}
+#payer-dette{
+    font-weight: 480;
+    width: 3rem;
+    color: #7e2c2c;
+    margin-top: .3rem;
+    font-size: .9rem;
+}
+#payer-dette:hover{
+    background-color: #7e2c2c;
+    color: #fff;
+}
